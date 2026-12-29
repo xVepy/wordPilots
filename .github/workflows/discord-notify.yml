@@ -28,7 +28,7 @@ jobs:
             });
 
             const content = [
-              `📦 **New Push to ${context.payload.repository.full_name}**`,
+              `📦 **New Update to ${context.payload.repository.full_name}**`,
               `Branch: \`${context.ref.replace("refs/heads/", "")}\``,
               `From: **${context.actor}**`,
               "",
